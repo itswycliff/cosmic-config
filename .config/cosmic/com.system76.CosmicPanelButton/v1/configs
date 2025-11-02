@@ -1,0 +1,8 @@
+{
+    "Dock": (
+       force_presentation: Some(Text),
+    ),
+    "Panel": (
+       force_presentation: Some(Icon),
+    ),
+}
